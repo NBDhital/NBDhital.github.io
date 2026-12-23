@@ -1,23 +1,35 @@
 <!--
   SITE FOOTER (shared on every page)
-  Edit contact details, quick links or profile links HERE ONLY.
+  Edit quick links or profile links HERE ONLY.
   Do not rename #year or #back-to-top: include.js uses both.
+  Footer-only styles use the "ft-" prefix.
 -->
+<style>
+  .site-footer { padding: 1.75rem 0 1rem; }
+  .ft-wrap { box-sizing: border-box; width: 100%; max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+  .ft-grid { display: grid; grid-template-columns: 1fr 1fr; text-align: left; }
+  .ft-col + .ft-col { border-left: 1px solid rgba(128,128,128,.35); padding-left: 3rem; }
+  .ft-col:first-child { padding-right: 3rem; }
+  .ft-col h2 { margin: 0 0 .75rem; font-size: 1rem; font-weight: 600; color: inherit; }
+  .ft-col ul { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column; column-gap: 1.5rem; row-gap: .25rem; list-style: none; margin: 0; padding: 0; }
+  .ft-col li { margin: 0; }
+  .site-footer .ft-col a { display: flex; align-items: center; min-height: 2rem; font-size: .9rem; line-height: 1.3; color: inherit; text-decoration: none; }
+  .site-footer .ft-col a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .site-footer .ft-col a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .ft-bottom { margin-top: 1.25rem; padding-top: .9rem; border-top: 1px solid rgba(128,128,128,.35); font-size: .8rem; text-align: center; }
+  @media (max-width: 800px) {
+    .ft-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+    .ft-col:first-child { padding-right: 0; }
+    .ft-col + .ft-col { border-left: 0; padding-left: 0; border-top: 1px solid rgba(128,128,128,.35); padding-top: 1.25rem; }
+  }
+</style>
+
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-wrap">
+  <div class="ft-wrap">
+    <div class="ft-grid">
 
-      <div>
-        <h4>Narayan Babu Dhital, Ph.D.</h4>
-        <p>Assistant Professor<br>
-          Department of Environmental Science<br>
-          Tribhuvan University &ndash; Patan Multiple Campus<br>
-          Nepal
-        </p>
-      </div>
-
-      <div>
-        <h4>Quick Links</h4>
+      <nav class="ft-col" aria-label="Footer">
+        <h2>Quick Links</h2>
         <ul>
           <li><a href="/professional-journey.html">Education &amp; Affiliations</a></li>
           <li><a href="/research.html">Research &amp; Publications</a></li>
@@ -26,30 +38,24 @@
           <li><a href="/blog.html">Blog</a></li>
           <li><a href="/contact.html">Contact</a></li>
         </ul>
-      </div>
+      </nav>
 
-      <div>
-        <h4>Academic &amp; Professional Profiles</h4>
-        <div class="footer-social">
-          <a href="http://www.scopus.com/inward/authorDetails.url?authorID=56147244400&partnerID=MN8TOARS"
-             title="Scopus" aria-label="Scopus author profile" target="_blank" rel="noopener">Sc</a>
-          <a href="https://www.webofscience.com/wos/author/record/X-5106-2019"
-             title="Web of Science" aria-label="Web of Science author record" target="_blank" rel="noopener">WoS</a>
-          <a href="https://orcid.org/0000-0002-6724-3133"
-             title="ORCID" aria-label="ORCID record" target="_blank" rel="noopener">iD</a>
-          <a href="https://scholar.google.com/citations?user=rg7NOREAAAAJ&hl=en"
-             title="Google Scholar" aria-label="Google Scholar profile" target="_blank" rel="noopener">GS</a>
-          <a href="https://www.researchgate.net/profile/Narayan-Dhital-2"
-             title="ResearchGate" aria-label="ResearchGate profile" target="_blank" rel="noopener">RG</a>
-          <a href="https://np.linkedin.com/in/nbdhital"
-             title="LinkedIn" aria-label="LinkedIn profile" target="_blank" rel="noopener">in</a>
-        </div>
+      <div class="ft-col">
+        <h2>Research Profiles</h2>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=rg7NOREAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0002-6724-3133" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="http://www.scopus.com/inward/authorDetails.url?authorID=56147244400&amp;partnerID=MN8TOARS" target="_blank" rel="noopener">Scopus</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/X-5106-2019" target="_blank" rel="noopener">Web of Science</a></li>
+          <li><a href="https://www.researchgate.net/profile/Narayan-Dhital-2" target="_blank" rel="noopener">ResearchGate</a></li>
+          <li><a href="https://np.linkedin.com/in/nbdhital" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
       </div>
 
     </div>
 
-    <div class="footer-bottom">
-      Copyright &copy; <span id="year"></span> Narayan Babu Dhital. All rights reserved.
+    <div class="ft-bottom">
+      Copyright &copy; <span id="year"></span>. All rights reserved.
     </div>
   </div>
 </footer>
