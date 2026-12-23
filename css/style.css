@@ -424,7 +424,7 @@ figcaption {
   font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
+  text-transform: none;
   color: var(--brass-deep);
   transition: color var(--dur-ui) var(--ease-out);
 }
